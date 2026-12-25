@@ -1,6 +1,8 @@
 # About Me
 **AI Engineer | Network Support | Instructor | Tech Content Creator**
 
+First-year Computer Science student at Assiut University and a graduate of Ahmed Deifallah International Applied Technology and Artificial Intelligence School. I worked at InnoSoft, where I contribute to real-world projects such as InnoCaptcha, alongside hands-on experience building and shipping open-source tools like Vizods, Figmatic, VoiceInSight, and DatasetIQ. Passionate about AI, automation, and turning ideas into working products, I also teach, create tech content, and provide network support.
+
 ---  
 
 ## Socials
