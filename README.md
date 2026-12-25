@@ -62,7 +62,5 @@ Converts any design, whether from Figma or our built-in designer, directly into 
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=Mordekai66&theme=transparent&hide_border=false&include_all_commits=false&count_private=false&layout=compact)<br/>
 ![](https://github-readme-streak-stats.herokuapp.com/?user=Mordekai66&theme=transparent&hide_border=false)
 
-## GitHub Trophies
-  ![](https://github-profile-trophy-ahmed.vercel.app/?username=Mordekai66&theme=onestar&no-bg=true&no-frame=true&row=1&column=7)
   
 ![](https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg)
